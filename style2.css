@@ -1,0 +1,95 @@
+@import url('https://fonts.googleapis.com/css2?family=Kelly+Slab&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Kelly Slab";
+}
+
+header {
+    background: url("1.jpg");
+    height: 100vh;
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: top right;
+    font-size: 32px;
+    padding: 30.7vh 2.5vw;
+}
+
+header a {
+    text-decoration: none;
+    color: rgb(150, 150, 194);
+}
+
+.import-russia h5{
+    font-size: 30px;
+    text-align: center;
+}
+
+.import-russia p {
+    font-size: 18px;
+}
+
+.import-russia {
+    padding: 15px 15px;
+    margin: 15px 15px;
+}
+
+header h1 {
+    font-size: 2rem;
+}
+
+header h2 {
+    font-size: 2rem;
+    margin: 10% 0;
+    width: 40.7%;
+    text-shadow: white 0 0 2px;
+}
+
+main h2 {
+    border: 3px solid black;
+    padding: 1% 4%;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+.artist {
+    display: inline-block;
+    width: 49%;
+    padding: 2% 0;
+    border: 3px solid black;
+    margin: 2px;
+}
+
+footer {
+    color: rgb(150, 150, 194);
+    font-size: 35px;
+}
+
+.text {
+    display: inline-block;
+    width: 49%;
+    vertical-align: top;
+}
+
+.image  {
+    display: inline-block;
+    width: 50%;
+    img {
+        width: 100%;
+    }
+}
+
+footer {
+    font-size: 185%;
+    text-align: center;
+    vertical-align: center;
+}
+
+@media (max-width: 800px) {
+    .artist {
+        width: 100%;
+        text-align: center;
+    }
+}
